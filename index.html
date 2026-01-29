@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Kandua - Kamus Gaul Bahasa Dayak</title>
+    <meta name="description" content="Portal pelestarian bahasa Dayak untuk generasi muda. Belajar kosakata Dayak Ngaju dengan gaya kekinian.">
+    
+    <style>
+        :root {
+            --primary: #e67e22;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1590012357758-0963054361c0?q=80&w=2000') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            padding: 15px 40px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .cta-button:hover {
+            background-color: #d35400;
+            transform: scale(1.1);
+        }
+
+        /* Kamus Section */
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        .search-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .dictionary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        .card .arti {
+            font-weight: bold;
+            color: var(--dark);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .card .contoh {
+            font-style: italic;
+            color: #666;
+            font-size: 0.95rem;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portal Kandua</h1>
+        <p>Menghidupkan Kembali Bahasa Dayak Ngaju dalam Genggaman Generasi Z.</p>
+        <a href="#kamus" class="cta-button">Cek Kamus Gaul</a>
+    </header>
+
+    <div class="container" id="kamus">
+        <div class="search-box">
+            <h2>Kamus Gaul Dayak Ngaju</h2>
+            <p>Kosakata pilihan untuk percakapan sehari-hari yang bikin kamu makin "Harati".</p>
+        </div>
+
+        <div class="dictionary-grid">
+            <div class="card">
+                <h3>Bahalap</h3>
+                <span class="arti">Bagus / Cantik</span>
+                <p class="contoh">"Outfit lo hari ini asli bahalap banget, bro!"</p>
+            </div>
+            <div class="card">
+                <h3>Kandua</h3>
+                <span class="arti">Jiwa / Semangat</span>
+                <p class="contoh">"Kalau ngerjain sesuatu harus pakai kandua."</p>
+            </div>
+            <div class="card">
+                <h3>Hanjeu</h3>
+                <span class="arti">Pagi</span>
+                <p class="contoh">"Selamat hanjeu, jangan lupa ngopi."</p>
+            </div>
+            <div class="card">
+                <h3>Kuman</h3>
+                <span class="arti">Makan</span>
+                <p class="contoh">"Gue laper parah nih, yuk cari tempat kuman."</p>
+            </div>
+            <div class="card">
+                <h3>Mihup</h3>
+                <span class="arti">Minum</span>
+                <p class="contoh">"Haus banget, butuh yang segar buat mihup."</p>
+            </div>
+            <div class="card">
+                <h3>Tiring</h3>
+                <span class="arti">Lihat / Tengok</span>
+                <p class="contoh">"Coba deh lo tiring dulu pemandangannya."</p>
+            </div>
+            <div class="card">
+                <h3>Puna</h3>
+                <span class="arti">Memang / Asli</span>
+                <p class="contoh">"Makanan ini puna enak, nggak ada lawan!"</p>
+            </div>
+            <div class="card">
+                <h3>Pahari</h3>
+                <span class="arti">Saudara / Teman</span>
+                <p class="contoh">"Santai aja, kita kan semua pahari di sini."</p>
+            </div>
+            <div class="card">
+                <h3>Batarung</h3>
+                <span class="arti">Berjuang</span>
+                <p class="contoh">"Lagi batarung demi masa depan."</p>
+            </div>
+            <div class="card">
+                <h3>Manyampai</h3>
+                <span class="arti">Ngobrol</span>
+                <p class="contoh">"Enak ya bisa manyampai santai begini."</p>
+            </div>
+            </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Portal Kandua - Lestarikan Budaya Borneo</p>
+    </footer>
+
+</body>
+</html>
